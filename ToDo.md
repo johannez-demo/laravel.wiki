@@ -1,0 +1,9 @@
+- Implement Laravel sanctum
+- Create CRUD for user
+- Create CRUD for posts
+- Implement unit tests
+- Implement feature tests
+- Implement e2e tests with Playwright
+- Containerize application
+- Terraform infrastructure
+- Pipeline with github actions
